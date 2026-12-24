@@ -1,0 +1,4 @@
+# Windows 10 64-bit / Python 3.8+ (64-bit)
+panda3d==1.10.16
+panda3d-gltf==1.2.1
+Pillow==10.4.0
